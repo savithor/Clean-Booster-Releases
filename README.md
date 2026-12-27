@@ -35,7 +35,7 @@
 
 ### حریم خصوصی
 
-برنامه به اینترنت وصل نمی‌شود. حساب کاربری و آمارگیری ندارد.
+حساب کاربری و آمارگیری ندارد و چیزی از تو یا سیستمت فرستاده نمی‌شود. برای خبر دادن نسخه‌ی جدید، حداکثر روزی یک بار فقط شماره‌ی نسخه از گیت‌هاب خوانده می‌شود. با زدن روی شماره‌ی نسخه پایین منو خاموش می‌شود و بعد از آن برنامه به اینترنت وصل نمی‌شود.
 
 </div>
 
@@ -68,7 +68,7 @@ Your settings go back when the game closes. Nothing is injected into the game. T
 
 ### Privacy
 
-The app never connects to the internet. There is no account and no analytics.
+There is no account and no analytics, and nothing about you or your PC is sent. To announce new versions, the app reads only the latest version number from GitHub, at most once a day. Press the version number at the bottom of the menu to turn this off; after that the app does not connect to the internet.
 
 ## Included font
 
