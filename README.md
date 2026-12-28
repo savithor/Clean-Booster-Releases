@@ -30,6 +30,7 @@
 
 - **اجرا با بوست:** ویندوز را برای بازی آماده می‌کند و گرافیک داخل Mortal Kombat 1، Counter-Strike 2، Dota 2 و Fortnite را با حالت سبک، متعادل یا نهایت هماهنگ می‌کند. بازی‌های دیگر را می‌شود یادش داد.
 - **اجرا فقط با بوست سیستم:** به گرافیک بازی دست نمی‌زند.
+- **اجرا بدون بوست:** هیچ چیزی را عوض نمی‌کند و فقط FPS را می‌سنجد تا ببینی بوست فرقی کرد یا نه.
 
 بعد از بسته شدن بازی، تنظیمات برمی‌گردند. چیزی داخل بازی تزریق نمی‌شود. برای سنجش FPS، برنامه را با دسترسی مدیر باز کن.
 
@@ -63,6 +64,7 @@ Close the app and install the new version over the old one. Your settings and th
 
 - **Play with boost:** makes Windows ready for the game and fits the graphics inside Mortal Kombat 1, Counter-Strike 2, Dota 2 and Fortnite to a light, balanced or full mode. You can teach it other games.
 - **Play with PC boost only:** leaves the graphics of the game alone.
+- **Play without boost:** changes nothing and only measures FPS, so you can see whether boost made a difference.
 
 Your settings go back when the game closes. Nothing is injected into the game. To measure FPS, open the app with admin rights.
 
