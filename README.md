@@ -18,7 +18,7 @@
 
 ### به‌روزرسانی
 
-برنامه را ببند و نسخه‌ی تازه را روی همان قبلی نصب کن. تنظیمات و قرنطینه می‌مانند.
+از نسخه‌ی 2.0.0 به بعد، وقتی نسخه‌ی تازه بیاید پایین منو خبرش را می‌بینی و با یک کلیک نصب می‌شود. اگر نسخه‌ی قدیمی‌تری داری، برنامه را ببند و نسخه‌ی تازه را روی همان نصب کن. تنظیمات و قرنطینه می‌مانند.
 
 ### چه چیزی پاک می‌شود
 
@@ -32,11 +32,11 @@
 - **اجرا فقط با بوست سیستم:** به گرافیک بازی دست نمی‌زند.
 - **اجرا بدون بوست:** هیچ چیزی را عوض نمی‌کند و فقط FPS را می‌سنجد تا ببینی بوست فرقی کرد یا نه.
 
-بعد از بسته شدن بازی، تنظیمات برمی‌گردند. چیزی داخل بازی تزریق نمی‌شود. برای سنجش FPS، برنامه را با دسترسی مدیر باز کن.
+بعد از بسته شدن بازی، تنظیمات برمی‌گردند. اگر سیستم وسط بازی خاموش شود، در ورود بعدی به ویندوز برمی‌گردند. چیزی داخل بازی تزریق نمی‌شود. برای سنجش FPS، برنامه را با دسترسی مدیر باز کن.
 
 ### حریم خصوصی
 
-حساب کاربری و آمارگیری ندارد و چیزی از تو یا سیستمت فرستاده نمی‌شود. برای خبر دادن نسخه‌ی جدید، حداکثر روزی یک بار فقط شماره‌ی نسخه از گیت‌هاب خوانده می‌شود. با زدن روی شماره‌ی نسخه پایین منو خاموش می‌شود و بعد از آن برنامه به اینترنت وصل نمی‌شود.
+حساب کاربری و آمارگیری ندارد و چیزی از تو یا سیستمت فرستاده نمی‌شود. برای خبر دادن نسخه‌ی جدید، حداکثر روزی یک بار فقط شماره‌ی نسخه از گیت‌هاب خوانده می‌شود. خود نسخه‌ی تازه فقط وقتی گرفته می‌شود که به‌روزرسانی را بزنی. با زدن روی شماره‌ی نسخه پایین منو خاموش می‌شود و بعد از آن برنامه به اینترنت وصل نمی‌شود.
 
 </div>
 
@@ -52,7 +52,7 @@ Cleans Windows, removes apps completely and boosts your PC while you play, in on
 
 ### Update
 
-Close the app and install the new version over the old one. Your settings and the quarantine stay.
+From version 2.0.0 on, the bottom of the menu tells you when a new version is out, and one click installs it. If you have an older version, close the app and install the new one over it. Your settings and the quarantine stay.
 
 ### What gets deleted
 
@@ -66,11 +66,11 @@ Close the app and install the new version over the old one. Your settings and th
 - **Play with PC boost only:** leaves the graphics of the game alone.
 - **Play without boost:** changes nothing and only measures FPS, so you can see whether boost made a difference.
 
-Your settings go back when the game closes. Nothing is injected into the game. To measure FPS, open the app with admin rights.
+Your settings go back when the game closes. If the PC goes off during a game, they go back at the next sign-in to Windows. Nothing is injected into the game. To measure FPS, open the app with admin rights.
 
 ### Privacy
 
-There is no account and no analytics, and nothing about you or your PC is sent. To announce new versions, the app reads only the latest version number from GitHub, at most once a day. Press the version number at the bottom of the menu to turn this off; after that the app does not connect to the internet.
+There is no account and no analytics, and nothing about you or your PC is sent. To announce new versions, the app reads only the latest version number from GitHub, at most once a day. The new version itself is downloaded only when you press update. Press the version number at the bottom of the menu to turn this off; after that the app does not connect to the internet.
 
 ## Included font
 
